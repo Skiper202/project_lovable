@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500&display=swap');
+
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-primary-background: #000000;
+  --color-secondary-background: #1a1a1a;
+  --color-accent-orange: #ff9800;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b3b3b3;
+  --color-navigation: #1f1f1f;
+
+  --font-primary: 'Google Sans', sans-serif;
+
+  --text-hero-heading: 64px;
+  --text-section-heading: 48px;
+  --text-body: 16px;
+  --text-button: 14px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+
+  --radius-card: 8px;
+  --radius-button: 24px;
+  --radius-full: 9999px;
+
+  --shadow-card: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-primary);
+    background-color: var(--color-primary-background);
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: normal;
+  }
+
+  h1 {
+    font-size: var(--text-hero-heading);
+    font-weight: var(--font-weight-regular);
+    color: var(--color-text-primary);
+    line-height: normal;
+  }
+
+  h2 {
+    font-size: var(--text-section-heading);
+    font-weight: var(--font-weight-regular);
+    color: var(--color-text-primary);
+    line-height: normal;
+  }
+
+  p {
+    font-size: var(--text-body);
+    font-weight: var(--font-weight-regular);
+    color: var(--color-text-secondary);
+    line-height: normal;
+  }
+
+  button {
+    font-size: var(--text-button);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-primary);
+    background-color: var(--color-accent-orange);
+    border-radius: var(--radius-button);
+    padding: 12px 24px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  button:hover {
+    filter: brightness(1.1); /* Equivalent to a slight darken/lighten for hover */
+  }
+
+  /* Global link styles, if needed */
+  a {
+    color: var(--color-text-primary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  a:hover {
+    color: var(--color-accent-orange);
+  }
+
+  /* Reset for common elements */
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  img, video {
+    max-width: 100%;
+    height: auto;
+    display: block; /* Removes extra space below images */
+  }
+}
